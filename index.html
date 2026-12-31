@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Резюме Капошки Василия — Junior Rust / C# / C++ разработчик, Красноярск, удалённо">
+  <meta name="author" content="Капошка Василий">
+  <title>Капошка Василий — Junior-разработчик (Rust · C# · C/C++)</title>
+  <style>
+    :root {
+      --accent: #a83c1e;
+      --ink: #1e242b;
+      --muted: #535e69;
+      --line: #d8dde3;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      font-family: "Carlito", "Liberation Sans", "DejaVu Sans", sans-serif;
+      color: var(--ink);
+      background: #e9edf2;
+      font-size: 10pt;
+      line-height: 1.32;
+    }
+    a { color: #8f3319; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .toolbar {
+      max-width: 210mm;
+      margin: 14px auto 0;
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+      padding: 0 4px;
+    }
+    .toolbar a {
+      background: #fff;
+      color: var(--ink);
+      border: 1px solid #cfd6de;
+      border-radius: 6px;
+      padding: 6px 12px;
+      font-size: 9.5pt;
+      font-weight: bold;
+    }
+
+    .page {
+      max-width: 210mm;
+      margin: 10px auto 28px;
+      padding: 12mm 13mm;
+      background: #fff;
+      box-shadow: 0 4px 22px rgba(20, 30, 50, 0.10);
+      border-radius: 4px;
+    }
+
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 7px;
+      margin-bottom: 8px;
+    }
+    h1 {
+      margin: 0 0 2px;
+      font-size: 22pt;
+      line-height: 1.1;
+      color: #14191f;
+    }
+    .role {
+      font-size: 12pt;
+      font-weight: bold;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+    .contacts {
+      font-size: 9.6pt;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2px 11px;
+    }
+    .contacts a { color: #1d4f91; }
+
+    section { margin-bottom: 8px; }
+    h2 {
+      font-size: 10.4pt;
+      text-transform: uppercase;
+      letter-spacing: 0.7px;
+      color: var(--ink);
+      margin: 0 0 4px;
+      padding-bottom: 2px;
+      border-bottom: 1px solid var(--line);
+    }
+    p { margin: 0; }
+
+    .skills { width: 100%; border-collapse: collapse; }
+    .skills td { padding: 1.5px 0; vertical-align: top; }
+    .skills td.k { width: 96px; font-weight: bold; color: #2c353f; padding-right: 6px; }
+
+    .project { margin-bottom: 6px; }
+    .project:last-child { margin-bottom: 0; }
+    .p-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .p-title { font-weight: bold; font-size: 10.2pt; color: #14191f; }
+    .p-title a { color: #14191f; border-bottom: 1px solid #c9a296; }
+    .p-meta { font-size: 8.8pt; color: var(--muted); white-space: nowrap; font-weight: normal; }
+    .p-stack { font-size: 8.9pt; color: var(--muted); margin-top: 0.5px; }
+    ul { margin: 2px 0 0; padding-left: 13px; }
+    li { margin-bottom: 1px; }
+    li::marker { color: var(--accent); }
+
+    .footer-note { color: var(--muted); font-size: 9.3pt; margin-top: 2px; }
+
+    code {
+      font-family: "Liberation Mono", "DejaVu Sans Mono", monospace;
+      font-size: 0.88em;
+    }
+
+    @page { size: A4; margin: 11mm 12mm 11mm 12mm; }
+    @media print {
+      html, body { background: #fff; font-size: 9.4pt; line-height: 1.27; }
+      .page { box-shadow: none; border-radius: 0; margin: 0; padding: 0; max-width: none; }
+      .toolbar { display: none; }
+      header { margin-bottom: 7px; padding-bottom: 6px; }
+      h1 { font-size: 20pt; }
+      .role { font-size: 11.2pt; margin-bottom: 3px; }
+      .contacts { font-size: 9.1pt; gap: 1px 10px; }
+      section { margin-bottom: 8.5px; }
+      h2 { font-size: 9.8pt; margin-bottom: 4px; padding-bottom: 2px; }
+      .skills td { padding: 1.5px 0; }
+      .skills td.k { width: 90px; }
+      .project { margin-bottom: 7px; }
+      .p-title { font-size: 9.8pt; }
+      .p-stack { font-size: 8.6pt; }
+      .p-meta { font-size: 8.5pt; }
+      ul { margin-top: 1.5px; }
+      li { margin-bottom: 0.5px; }
+      .footer-note { font-size: 9pt; }
+      code { font-size: 0.87em; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <a href="Kaposhka_Vasily_CV.pdf" download>Скачать PDF</a>
+    <a href="Kaposhka_Vasily_CV.docx" download>Скачать DOCX</a>
+  </div>
+
+  <main class="page">
+    <header>
+      <h1>Капошка Василий</h1>
+      <div class="role">Junior-разработчик — Rust · C# · C/C++</div>
+      <div class="contacts">
+        <span><b>Красноярск</b> (удалённо)</span>
+        <span><a href="mailto:v.kaposhka@mail.ru">v.kaposhka@mail.ru</a></span>
+        <span>Telegram: <a href="https://t.me/Vlasdt">@Vlasdt</a></span>
+        <span><a href="https://github.com/Vlasdt">github.com/Vlasdt</a></span>
+      </div>
+    </header>
+
+    <section>
+      <h2>О себе</h2>
+      <p>
+        Студент 4-го курса ИМиФи СФУ. Основной язык — <b>Rust</b> (edition 2024): TUI-приложения, GPU-рендеринг на <b>wgpu/WGSL</b>,
+        игры на <b>Bevy</b> и embedded под ESP32. Пишу также на <b>C#</b> и <b>C++</b> (ООП, обобщения, OpenGL).
+        Сильная база по алгоритмам, графам и численным методам. Ищу удалённую junior-позицию или стажировку.
+      </p>
+    </section>
+
+    <section>
+      <h2>Ключевые навыки</h2>
+      <table class="skills">
+        <tr>
+          <td class="k">Языки</td>
+          <td><b>Rust</b> (основной), <b>C#</b>, <b>C/C++</b>; базово SQL, Bash, Lua, WGSL</td>
+        </tr>
+        <tr>
+          <td class="k">Rust</td>
+          <td>Cargo, ratatui/crossterm, rodio, wgpu, winit, rustfft, bevy (ECS), serde, plotters/plotly, mysql; unit-тесты, clippy, no_std</td>
+        </tr>
+        <tr>
+          <td class="k">C# / .NET</td>
+          <td>ООП, обобщения (Generics), коллекции, индексаторы, BigInteger, WinForms, OpenTK (OpenGL)</td>
+        </tr>
+        <tr>
+          <td class="k">C / C++</td>
+          <td>OpenGL (GLUT/GLU: освещение, материалы, текстуры BMP), указатели, бинарные файлы; шейдеры WGSL</td>
+        </tr>
+        <tr>
+          <td class="k">Инструменты</td>
+          <td>Git, GitHub, Linux (Wayland/Hyprland), Bash, ESP-IDF, MySQL (чтение и запросы через пул соединений)</td>
+        </tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Проектный опыт</h2>
+
+      <div class="project">
+        <div class="p-head">
+          <span class="p-title"><a href="https://github.com/Vlasdt/advs">advs (psyviz)</a> — GPU-аудиовизуализатор в реальном времени</span>
+          <span class="p-meta">окт. 2026</span>
+        </div>
+        <div class="p-stack">Rust · wgpu (Vulkan) · WGSL · rustfft · PulseAudio · winit · bytemuck</div>
+        <ul>
+          <li>Рендер в духе MilkDrop на GPU: пинг-понг текстуры обратной связи 1280×720, варп прошлого кадра и отрисовка волны в шейдерах WGSL; на CPU — только захват аудио и FFT.</li>
+          <li>Захват системного звука (PulseAudio monitor, 44,1 кГц) в отдельном потоке через <code>Arc&lt;Mutex&lt;VecDeque&lt;f32&gt;&gt;&gt;</code>; FFT на 2048 сэмплов, разделение спектра (бас/мид/требл) и детекция бита; пресеты с плавным кроссфейдом и передачей uniform-буфера через <code>#[repr(C)]</code>/<code>bytemuck</code>.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <div class="p-head">
+          <span class="p-title"><a href="https://github.com/Vlasdt/mp3book">mp3book</a> — TUI-плеер аудиокниг с закладками</span>
+          <span class="p-meta">дек. 2026</span>
+        </div>
+        <div class="p-stack">Rust (edition 2024) · ratatui · crossterm · rodio (Symphonia) · serde / serde_json</div>
+        <ul>
+          <li>Адаптивный терминальный интерфейс (компактный режим при малом размере окна, шкала прогресса, подсказки), перемотка MP3 ±15 с / ±5 / ±30 мин, громкость и управление независимо от раскладки.</li>
+          <li>Закладки по пути к файлу в JSON: автосохранение раз в 5 с и при паузе, атомарная запись через временный файл, перечитывание перед записью (не затираются данные других копий), защита от битого файла. Unit-тесты.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <div class="p-head">
+          <span class="p-title"><a href="https://github.com/Vlasdt/bevy_game">bevy_game</a> — прототип 3D-игры от первого лица</span>
+          <span class="p-meta">июнь – дек. 2026</span>
+        </div>
+        <div class="p-stack">Rust · Bevy 0.19 (ECS) · glTF</div>
+        <ul>
+          <li>Разделение сущностей игрока (yaw, гравитация, ходьба/бег, прыжок) и дочерней камеры (pitch) в ECS; конечный автомат состояний <code>PlayerState</code>, загрузка glTF-моделей.</li>
+          <li>Управление мышью (захват курсора) и геймпадом (стики с deadzone, кнопки), встроенный оверлей FPS и график времени кадра.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <div class="p-head">
+          <span class="p-title">Embedded и bare-metal: <a href="https://github.com/Vlasdt/esp_learn">esp_learn</a>, <a href="https://github.com/Vlasdt/rust_os">rust_os</a></span>
+          <span class="p-meta">июль 2026</span>
+        </div>
+        <ul>
+          <li><b>esp_learn</b> (ESP32): асинхронный таймер ESP-IDF (<code>.await</code>, <code>block_on</code>), профили Cargo для уменьшения Flash (<code>opt-level = "z"</code>).</li>
+          <li><b>rust_os:</b> ядро <code>no_std</code>/<code>no_main</code> с panic handler и линкерным скриптом, вывод в VGA-память (<code>0xB8000</code>) без ОС.</li>
+        </ul>
+      </div>
+
+      <div class="project">
+        <div class="p-head">
+          <span class="p-title">Алгоритмы, криптография и численные методы</span>
+          <span class="p-meta">2024 – 2026</span>
+        </div>
+        <ul>
+          <li><b>Графы и комбинаторика (Rust):</b> <a href="https://github.com/Vlasdt/comb1laba">comb1laba</a> (задача о взвешенном доминирующем множестве: лексикографический перебор и код Грея), <a href="https://github.com/Vlasdt/comb2laba">comb2laba</a> (генерация сочетаний), <a href="https://github.com/Vlasdt/comb3">comb3</a> (BFS и остовный лес), <a href="https://github.com/Vlasdt/Prima_Kraskal">Prima_Kraskal</a> (алгоритмы Прима и Краскала, поиск циклов через DFS, отрисовка графа), <a href="https://github.com/Vlasdt/Dijkstras_algorithm">Dijkstras_algorithm</a> (критический путь в DAG методом Флойда–Уоршелла с восстановлением пути).</li>
+          <li><b>Численные методы (Rust):</b> <a href="https://github.com/Vlasdt/Finite_difference_method">Finite_difference_method</a> (явные разностные схемы с условиями Дирихле и Неймана, вывод в терминал), <a href="https://github.com/Vlasdt/elliptic_equation">elliptic_equation</a> и <a href="https://github.com/Vlasdt/matmod8">matmod8</a> (методы Якоби, Зейделя и Ритца, HTML-графики <code>plotly</code>), <a href="https://github.com/Vlasdt/matmod9">matmod9</a> (2D-теплопроводность с конвекцией и излучением), <a href="https://github.com/Vlasdt/comp_algebra_1">comp_algebra_1</a> (символьная обратная матрица через <code>symbolic_math</code>).</li>
+          <li><b>Криптография (C#):</b> <a href="https://github.com/Vlasdt/BBS">BBS</a> (генератор Блюма–Блюма–Шуба, шифрование/дешифрование текста на <code>BigInteger</code> с расширенным алгоритмом Евклида), <a href="https://github.com/Vlasdt/EvenText">EvenText</a> (вероятностный тест простоты Соловея–Штрассена, символ Якоби), <a href="https://github.com/Vlasdt/EllipticCurveOPertations">EllipticCurveOPertations</a> (арифметика эллиптической кривой над простым полем, умножение скаляра double-and-add, порядок точки).</li>
+          <li><b>ООП и графика (C# / C++):</b> обобщённые контейнеры <code>TArray&lt;T&gt;</code>/<code>TSortedArray&lt;T&gt;</code> с WinForms (<a href="https://github.com/Vlasdt/Laba7">Laba7</a>), анонимные методы и <code>TList&lt;T&gt;</code> (<a href="https://github.com/Vlasdt/Laba6Star">Laba6Star</a>); интерактивный 3D-куб на OpenTK (<a href="https://github.com/Vlasdt/OpenTK">OpenTK</a>); на C++ — загрузка BMP-текстур, освещение и материалы в OpenGL (<a href="https://github.com/Vlasdt/Textur">Textur</a>), графики функций и поиск экстремумов (<a href="https://github.com/Vlasdt/Graphick">Graphick</a>).</li>
+        </ul>
+      </div>
+    </section>
+
+    <section style="margin-bottom: 0;">
+      <h2>Образование и формат работы</h2>
+      <div class="p-head">
+        <span><b>СФУ, Институт математики и фундаментальной информатики (ИМиФи)</b></span>
+        <span class="p-meta">2023 – 2027 (ожид.)</span>
+      </div>
+      <div>Бакалавриат, 4-й курс · г. Красноярск</div>
+      <div class="footer-note">
+        <b>Языки:</b> русский — родной; английский — чтение технической документации.
+        <b>График:</b> удалённо, частичная занятость / гибкий график, готов к стажировке с переходом на junior-позицию.
+      </div>
+    </section>
+  </main>
+</body>
+</html>
